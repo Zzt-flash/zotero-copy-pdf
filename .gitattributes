@@ -1,0 +1,6 @@
+# keep source files LF on every platform
+* text=auto
+*.js text eol=lf
+*.json text eol=lf
+*.py text eol=lf
+*.md text eol=lf

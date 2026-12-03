@@ -1,0 +1,16 @@
+# build output
+*.xpi
+dist/
+
+# local install helper (needs a local zotero-agent bridge)
+install.js
+
+# python
+__pycache__/
+*.pyc
+
+# editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

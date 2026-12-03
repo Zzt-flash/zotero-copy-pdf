@@ -1,0 +1,12 @@
+{
+  "addons": {
+    "zotero-copy-pdf@workbuddy": {
+      "updates": [
+        {
+          "version": "1.0.7",
+          "update_link": "https://github.com/Zzt-flash/zotero-copy-pdf/releases/download/v1.0.7/zotero-copy-pdf.xpi"
+        }
+      ]
+    }
+  }
+}

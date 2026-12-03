@@ -1,0 +1,15 @@
+{
+	"manifest_version": 2,
+	"name": "Copy PDF File",
+	"version": "1.0.7",
+	"description": "Adds '复制 PDF 文件路径' and '复制 PDF 文件' to Zotero's tab context menu and item context menu.",
+	"homepage_url": "https://github.com/Zzt-flash/zotero-copy-pdf",
+	"applications": {
+		"zotero": {
+			"id": "zotero-copy-pdf@workbuddy",
+			"update_url": "https://raw.githubusercontent.com/Zzt-flash/zotero-copy-pdf/main/updates.json",
+			"strict_min_version": "7.0",
+			"strict_max_version": "10.*"
+		}
+	}
+}
